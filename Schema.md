@@ -4,8 +4,8 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `first_name`      | string    | not null                  |
-| `last_name`       | string    | not null                  |
+| `first_name`      | string    |                |
+| `last_name`       | string    |                |
 | `email`           | string    | not null, indexed, unique |
 | `phone_number`    | string    | indexed, unique           |
 | `session_token`   | string    | not null, indexed, unique |
